@@ -1,4 +1,4 @@
-# Reverse Engineering: Task 1 — CRACKME 01
+# Reverse Engineering: Task 1 CRACKME 01
 
 ## Recovered Password
 
