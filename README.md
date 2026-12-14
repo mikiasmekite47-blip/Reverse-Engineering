@@ -1,4 +1,4 @@
-# CRACKME 01 — Reverse Engineering & Patching
+# Reverse Engineering & Patching
 
 A reverse-engineering exercise: recover a hardcoded password from a Windows
 PE32+ binary, then patch the binary so it accepts **any** password.
