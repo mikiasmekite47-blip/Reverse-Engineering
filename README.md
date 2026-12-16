@@ -19,8 +19,8 @@ The full screen recording (~300 MB) is hosted externally due to size limits:
 
 | File | Description |
 |---|---|
-| `01-original.exe` | Untouched original binary — only accepts `youG0Tme` |
-| `01-patched.exe` | Patched binary — accepts any input as a valid password |
+| `01-original.exe` | Untouched original binary only accepts `youG0Tme` |
+| `01-patched.exe` | Patched binary accepts any input as a valid password |
 | `password.txt` | Recovered password, plain text |
 | `REPORT.md` | Full process write-up (architecture ID, password-check location, recovery method, exact patched bytes) |
 | `screenshots/` | 11 numbered screenshots covering the full process |
