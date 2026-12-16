@@ -41,7 +41,7 @@ ReadFile
 WriteFile
 ```
 
-Only 4 imports total — this immediately tells us the program does nothing
+Only 4 imports total this immediately tells us the program does nothing
 more than basic console I/O: no file writes, no network, no registry. This
 was later confirmed again from inside Ghidra's own disassembly.
 
@@ -226,4 +226,4 @@ Due to file size limits, the full screen recording (`Reverse_enginnering.mp4`,
 ~300 MB) is hosted separately on Google Drive rather than included in this
 zip:
 
-**[PASTE YOUR GOOGLE DRIVE LINK HERE]**
+**[https://drive.google.com/file/d/1sN-5f8MgYTwEx_LJ2zyd0UGtrSz7mnhx/view?usp=sharing]**
