@@ -13,7 +13,7 @@ youG0Tme
 
 The full screen recording (~300 MB) is hosted externally due to size limits:
 
-**[PASTE YOUR GOOGLE DRIVE / YOUTUBE LINK HERE]**
+**[https://drive.google.com/file/d/1sN-5f8MgYTwEx_LJ2zyd0UGtrSz7mnhx/view?usp=sharing]**
 
 ## Files
 
